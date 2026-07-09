@@ -3,7 +3,7 @@
 **Project:** Launch of "Nearby" Feature — Location-Based User Matching
 **Company:** Fictional SaaS Co. (sample/portfolio artifact)
 **Prepared by:** Brice Woodard
-**Date:** [Date]
+**Date:** March 2, 2026
 **Status:** Draft for review
 
 ---
